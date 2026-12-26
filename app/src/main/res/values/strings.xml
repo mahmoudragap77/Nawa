@@ -1,0 +1,201 @@
+<resources>
+    <string name="app_name">Nawa</string>
+    <string name="charity_logo">Nawa logo</string>
+    <string name="charity_name">Nawa Charity</string>
+    <string name="skip">Skip</string>
+    <string name="greeting_salam">As-salamu alaykum</string>
+    <string name="charity_location">Hope City · Demo data</string>
+    <string name="friday">Friday</string>
+    <string name="friday_donate_little_is_enough">Friday Donate , Little is Enough</string>
+    <string name="season_project">Season Project</string>
+    <string name="winter_blanket_for_need">winter blanket for need</string>
+    <string name="info">Warm need family in winter</string>
+    <string name="home">Home</string>
+    <string name="projects">Projects</string>
+    <string name="donate">Donate</string>
+    <string name="monthly">Monthly</string>
+    <string name="season">Season</string>
+    <string name="goal">Goal</string>
+    <string name="orphan_kafala">Orphan Kafala</string>
+    <string name="kafala_description">Kafala Description</string>
+    <string name="food_bag">Food Bag</string>
+    <string name="food_bag_description">Food Bag Description</string>
+    <string name="winter_blanket">winter blanket</string>
+    <string name="winter_blanket_description">winter blanket for needs</string>
+    <string name="patient_card">Patient Card</string>
+    <string name="patient_card_description">Patient Card</string>
+    <string name="full_charity_hospital">Community Health Clinic</string>
+    <string name="full_charity_hospital_description">A community health clinic for families in need</string>
+    <string name="project_not_found">Project not found</string>
+    <string name="raised_of_goal">%1$d from %2$d EGP</string>
+    <string name="projects_list">Projects</string>
+    <string name="choose_amount">Choose amount for %1$s</string>
+    <string name="amount_in_egp">Amounts in EGP, monthly</string>
+    <string name="back">back</string>
+    <string name="share">share</string>
+    <string name="amount_stop_anytime">You can stop anytime from My donations.</string>
+    <string name="privacy_note">To protect families\' dignity, we never show beneficiaries\' names or photos, only aggregate numbers and general updates.</string>
+    <string name="registration_note">Portfolio project with demo data · We send you a receipt after your donation is confirmed</string>
+    <string name="donate_now">Sponsor now</string>
+    <string name="save">Save</string>
+    <string name="about">about %1$s</string>
+    <string name="where_your_donation_goes">Where Your Donation Goes</string>
+    <string name="for_charity">For Charity</string>
+    <string name="expenses_management">Expenses And Management</string>
+    <string name="percent">%1$d%%</string>
+    <string name="food">Food</string>
+    <string name="health">Health</string>
+    <string name="quran">Quran</string>
+    <string name="seasons">Seasons</string>
+    <string name="satr">Satr</string>
+    <string name="awqaf">Awqaf</string>
+    <string name="zakat_calc">Zakat Calculator</string>
+    <string name="category_kafalat">kafalat</string>
+    <string name="notification">Notification</string>
+    <string name="today_is">Donation Of %1$s</string>
+    <string name="today_is_donate_with_little">Today is %1$s , Donate With Little</string>
+
+    <string name="orphan_kafala_tagline">Be an orphan\'s support… and a neighbor to the Prophet ﷺ in Paradise</string>
+    <string name="food_bank_tagline">No one sleeps hungry</string>
+    <string name="winter_blanket_tagline">A warm blanket… shields a family from winter\'s cold</string>
+
+    <string name="of_goal_egp">From %1$,d EGP</string>
+    <string name="remaining">Remaining %1$,d EGP</string>
+    <string name="ends_on">Ends %1$s</string>
+
+    <string name="donate_now_with_amount">Donate now %1$d EGP</string>
+
+    <string name="choose_category">Choose a cause</string>
+    <string name="our_impact">Our Impact</string>
+    <string name="impact_hundreds">Hundreds</string>
+    <string name="impact_families_monthly">Families monthly</string>
+    <string name="impact_thousands">Thousands</string>
+    <string name="impact_people_monthly">People monthly</string>
+    <string name="impact_tens">Tens</string>
+    <string name="impact_years_of_giving">Years of giving</string>
+    <string name="org_registered_title">Demo Charity</string>
+    <string name="org_registration_number">Demo registration no. 0000</string>
+    <string name="org_address">Demo Street, Hope City</string>
+    <string name="contact_us">Contact us</string>
+    <string name="donation_one_time">One time</string>
+    <string name="donation_monthly">Monthly</string>
+    <string name="other_amount">Other amount</string>
+    <string name="payment_vodafone_cash">Vodafone Cash</string>
+    <string name="payment_we_cash">WE Cash</string>
+    <string name="payment_insta_pay">InstaPay</string>
+    <string name="donate_as_anonymous">Donate As Anonymous</string>
+    <string name="donation_sheet_title">Donate to this project</string>
+    <string name="donation_sheet_subtitle">%1$s · Amount in Egyptian pounds</string>
+    <string name="close">Close</string>
+    <string name="transfer_method">Transfer method</string>
+    <string name="transfer_to_number">Transfer to number</string>
+    <string name="copy_number">Copy number</string>
+    <string name="send_receipt">Transferred? Send the receipt</string>
+    <string name="donation_receipt_note">We confirm your donation and send you a receipt · Demo project, no real payments</string>
+
+    <string name="donations">%1$d Donations</string>
+
+    <!-- Donation status -->
+    <string name="donation_status_confirmed">Donation confirmed</string>
+    <string name="donation_status_pending">Waiting for transfer confirmation</string>
+
+    <!-- Filters -->
+    <string name="filter_all">All</string>
+    <string name="filter_receipts">Receipts</string>
+    <string name="filter_updates">Project updates</string>
+
+    <!-- Summary card -->
+    <string name="donations_total_label">Total donated this year</string>
+    <string name="total_amount_egp">%1$,d EGP</string>
+    <string name="projects_count">%1$d projects</string>
+    <string name="donations_count">%1$d donations</string>
+
+    <!-- Active sponsorship -->
+    <string name="active_sponsorship">Active monthly sponsorship</string>
+    <string name="sponsorship_summary">%1$s · %2$,d EGP · Next reminder</string>
+    <string name="stop_sponsorship">Stop</string>
+
+    <!-- Donation card -->
+    <string name="donation_amount_egp">%1$,d EGP</string>
+    <string name="donation_meta_with_receipt">%1$s · %2$s · Receipt no. %3$s</string>
+    <string name="donation_meta_pending">%1$s · %2$s</string>
+    <string name="update_title">New update</string>
+    <string name="receipt_pdf">Receipt PDF</string>
+    <string name="donate_again">Donate again</string>
+    <string name="donation_pending_note">We\'ll review your receipt and notify you once it\'s confirmed.</string>
+    <string name="no_donations_in_filter">No donations here yet</string>
+    <string name="more">More</string>
+
+    <string name="more_guest">Guest</string>
+    <string name="more_guest_hint">Register your number to keep your donation history</string>
+    <string name="more_login">Sign in</string>
+    <string name="more_about">About the charity</string>
+    <string name="more_notifications">Notifications</string>
+    <string name="more_language">Language</string>
+    <string name="more_language_value">Arabic</string>
+    <string name="more_privacy">Privacy policy</string>
+    <string name="more_delete_account">Delete account</string>
+    <string name="more_version">Version %1$s</string>
+
+    <string name="no_projects_in_category">No projects in this category yet</string>
+    <string name="search">Search</string>
+
+    <string name="quran_circles">Quran Memorization Circles</string>
+    <string name="quran_circles_description">Support teachers and students of the Quran in study circles</string>
+    <string name="quran_circles_tagline">The best of you are those who learn the Quran and teach it</string>
+
+    <string name="satr_marriage">Bridal Support</string>
+    <string name="satr_marriage_description">Furnishing a home for orphaned and needy brides</string>
+    <string name="satr_marriage_tagline">Protect a girl\'s dignity… and bring joy to a new home</string>
+
+    <string name="waqf_well">Water Well Waqf</string>
+    <string name="waqf_well_description">A clean drinking-water well for a village in need</string>
+    <string name="waqf_well_tagline">An ongoing charity… benefiting people for years</string>
+    <string name="about_us">About Us</string>
+    <string name="about_us_body">Nawa is a fictional charity created as a portfolio project to showcase an Android app. Every project, number and text here is demo data, and no real donations are collected.</string>
+    <string name="about_goals_title">Our upcoming goals</string>
+    <string name="about_goal_hospital">Open a community health clinic</string>
+    <string name="about_goal_quran_school">Build a learning center for children</string>
+    <string name="about_goal_waqf">Launch endowment (waqf) projects that serve everyone</string>
+
+
+    <string name="contact_dialog_title">How would you like to connect?</string>
+    <string name="call_us">Call</string>
+    <string name="whatsapp">WhatsApp</string>
+    <string name="cancel">Cancel</string>
+
+
+    <string name="my_donations_tab">My Impact</string>
+    <string name="my_donations_title">My Impact</string>
+
+    <string name="number_copied">Number copied</string>
+    <string name="receipt_picked">Receipt image selected</string>
+    <string name="receipt_change">Change</string>
+    <string name="receipt_remove">Remove</string>
+    <string name="receipt_send_now">Send receipt</string>
+    <string name="receipt_sending">Sending…</string>
+    <string name="receipt_sent_title">We got your receipt</string>
+    <string name="receipt_sent_body">We will review your donation and confirm it in your notifications.</string>
+
+    <string name="transfer_summary">Transfer EGP %1$d via %2$s</string>
+    <string name="transfer_summary_monthly">Transfer EGP %1$d monthly via %2$s</string>
+    <string name="receipt_sent_summary">Donation of EGP %1$d via %2$s</string>
+
+    <string name="retry">Try again</string>
+    <string name="error_generic">Something went wrong. Check your connection and try again.</string>
+    <string name="no_donations_yet">No donations yet. Your first donation will appear here.</string>
+    <string name="notifications_today">Today</string>
+    <string name="notifications_older">Earlier</string>
+    <string name="notifications_empty">No notifications yet</string>
+    <string name="notif_donation_confirmed_title">Your donation is confirmed</string>
+    <string name="notif_donation_confirmed_body">Receipt no. 1024 is ready to download.</string>
+    <string name="notif_charity_update_title">Orphan sponsorship update</string>
+    <string name="notif_charity_update_body">A general update from the charity, with no beneficiary names.</string>
+    <string name="notif_monthly_title">Monthly sponsorship reminder</string>
+    <string name="notif_monthly_body">Your monthly sponsorship is due soon.</string>
+
+    <!-- Demo / portfolio -->
+    <string name="charity_tagline">A small seed… a big impact</string>
+    <string name="demo_notice">Portfolio project · All data is for demonstration only</string>
+    <string name="demo_payment_notice">Demo payment · No real money is transferred</string>
+</resources>

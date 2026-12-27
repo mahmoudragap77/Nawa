@@ -98,14 +98,10 @@ fun ProjectsScreen(
             ) {
                 items(projects, key = { it.id }) { project ->
                     ProjectCard(
-                        category = project.type,
-                        badge = project.type.badge,
-                        title = project.title,
-                        description = project.description,
-                        raised = project.raised,
-                        goal = project.goal,
-                        onClick = { onProjectClick(project.id) }
-                    )
+                        project = project,
+                        onClick = { onProjectClick(project.id) },
+
+                        )
                 }
             }
         }

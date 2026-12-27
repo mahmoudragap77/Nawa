@@ -71,8 +71,8 @@ fun FeaturedProjectCard(
                     .height(180.dp)
             ) {
                 Image(
-                    painter = painterResource(R.drawable.kafala),
-                    contentDescription = stringResource(R.string.kafala_description),
+                    painter = painterResource(projectImageRes(project.imageUrl)),
+                    contentDescription = project.title,
                     contentScale = ContentScale.Crop,
                     modifier = Modifier.fillMaxSize(),
                 )

@@ -1,6 +1,7 @@
 package com.nawa.nawa.components
 
 import android.content.res.Configuration
+import androidx.annotation.StringRes
 import androidx.compose.foundation.BorderStroke
 import androidx.compose.foundation.Image
 import androidx.compose.foundation.background
@@ -32,28 +33,25 @@ import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import com.nawa.nawa.R
+import com.nawa.nawa.data.Project
 import com.nawa.nawa.data.ProjectType
+import com.nawa.nawa.data.projects
 import com.nawa.nawa.ui.theme.NawaTheme
 
 
 @Composable
 fun ProjectCard(
+    project: Project,
     modifier: Modifier = Modifier,
-    category: ProjectType,
-    title: String,
-    description: String = "",
-    badge: Int,
-    raised: Int? = null,
-    goal: Int? = null,
-    onClick: () -> Unit = {},
+    onClick: () -> Unit = {}
 ) {
-    val progress = if (raised != null && goal != null && goal > 0) {
-        (raised.toFloat() / goal).coerceIn(0f, 1f)
+    val progress = if (project.raised != null && project.goal != null && project.goal > 0) {
+        (project.raised.toFloat() / project.goal).coerceIn(0f, 1f)
     } else {
         0f // default to 0 if values are missing or invalid
     }
 
-    val (container, content) = badgeColor(category)
+    val (container, content) = badgeColor(project.type)
 
     Card(
         modifier = modifier
@@ -78,13 +76,13 @@ fun ProjectCard(
             horizontalArrangement = Arrangement.SpaceBetween
         ) {
             Image(
-                painter = painterResource(id = R.drawable.kafala),
+                painter = painterResource(projectImageRes(project.imageUrl)),
                 contentDescription = null,
                 modifier = Modifier
                     .size(88.dp)
                     .clip(RoundedCornerShape(12.dp)),
                 contentScale = ContentScale.Crop,
-                alignment = Alignment.CenterEnd
+                alignment = Alignment.Center
             )
 
             Column(
@@ -101,7 +99,7 @@ fun ProjectCard(
                 ) {
 
                     Text(
-                        text = stringResource(badge),
+                        text = stringResource(project.type.badgeRes()),
                         style = MaterialTheme.typography.labelMedium.copy(
                             fontWeight = FontWeight.Bold,
                             color = content
@@ -112,7 +110,7 @@ fun ProjectCard(
 
 
                 Text(
-                    text = title,
+                    text = project.title,
                     style = MaterialTheme.typography.titleLarge.copy(
                         fontWeight = FontWeight.Bold,
                         color = MaterialTheme.colorScheme.onSurface,
@@ -124,7 +122,7 @@ fun ProjectCard(
 
                 Spacer(modifier = Modifier.height(2.dp))
 
-                if (raised != null && goal != null) {
+                if (project.raised != null && project.goal != null) {
                     Column(
                         modifier = Modifier
                             .fillMaxWidth()
@@ -132,14 +130,18 @@ fun ProjectCard(
                     ) {
                         ProgressIndicator(currentProgress = progress)
                         Text(
-                            text = stringResource(R.string.raised_of_goal, raised, goal),
+                            text = stringResource(
+                                R.string.raised_of_goal,
+                                project.raised,
+                                project.goal
+                            ),
                             style = MaterialTheme.typography.bodySmall,
                             color = MaterialTheme.colorScheme.onSurfaceVariant
                         )
                     }
                 } else {
                     Text(
-                        text = description,
+                        text = project.description,
                         style = MaterialTheme.typography.bodyMedium.copy(
                             color = MaterialTheme.colorScheme.onSurfaceVariant
                         ),
@@ -156,6 +158,12 @@ fun ProjectCard(
     }
 }
 
+@StringRes
+private fun ProjectType.badgeRes(): Int = when (this) {
+    ProjectType.Monthly -> R.string.monthly
+    ProjectType.Seasonal -> R.string.season_project
+    ProjectType.FundingGoal -> R.string.goal
+}
 
 @Preview(showBackground = true, showSystemUi = true, locale = "ar")
 @Composable
@@ -163,10 +171,7 @@ private fun ProjectCardMonthlyPreview() {
     NawaTheme {
         Box(modifier = Modifier.padding(16.dp)) {
             ProjectCard(
-                category = ProjectType.Monthly,
-                title = "كفالة شهرية",
-                description = "كفالة ماديه ومعنوية للايتام",
-                badge = R.string.monthly
+                project = projects.first(),
             )
         }
     }
@@ -178,10 +183,7 @@ private fun ProjectCardSeasonPreview() {
     NawaTheme {
         Box(modifier = Modifier.padding(16.dp)) {
             ProjectCard(
-                category = ProjectType.Seasonal,
-                title = "كفالة شهرية",
-                description = "كفالة ماديه ومعنوية للايتام",
-                badge = R.string.season_project
+                project = projects.first(),
             )
         }
     }
@@ -196,11 +198,7 @@ private fun ProjectCardGoalPreview() {
     NawaTheme {
         Box(modifier = Modifier.padding(16.dp)) {
             ProjectCard(
-                category = ProjectType.FundingGoal,
-                title = "مستشفي خيرية",
-                badge = R.string.goal,
-                raised = 4000,
-                goal = 8500
+                project = projects.first(),
             )
         }
     }

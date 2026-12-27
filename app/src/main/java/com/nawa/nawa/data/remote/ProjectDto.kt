@@ -15,6 +15,7 @@ data class ProjectDto(
     val goal: Long? = null,
     val endDate: String? = null,
     val beneficiariesPercent: Float = 0.9f,
+    val imageUrl: String? = null
 )
 
 fun ProjectDto.toProject() = Project(
@@ -28,4 +29,5 @@ fun ProjectDto.toProject() = Project(
     goal = goal?.toInt(),
     endDate = endDate,
     beneficiariesPercent = beneficiariesPercent,
+    imageUrl = imageUrl
 )

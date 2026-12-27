@@ -17,7 +17,8 @@ val projects = listOf(
         type = ProjectType.Monthly,
         categoryId = 1,
         tagline = "كن سندًا ليتيم… وجاور النبي ﷺ في الجنة",
-    ),
+
+        ),
     Project(
         id = "1",
         title = "شنطة الإطعام",

@@ -10,7 +10,6 @@ import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Modifier
-import androidx.compose.ui.graphics.painter.Painter
 import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.res.stringResource
@@ -22,7 +21,7 @@ import com.nawa.nawa.ui.theme.NawaTheme
 
 @Composable
 fun ProjectImage(
-    painter: Painter,
+    imageKey: String?,
     description: String,
     onBackClick: () -> Unit,
     onShareClick: () -> Unit,
@@ -35,7 +34,7 @@ fun ProjectImage(
             .height(240.dp),
     ) {
         Image(
-            painter = painter,
+            painter = painterResource(projectImageRes(imageKey)),
             contentDescription = description,
             contentScale = ContentScale.Crop,
             modifier = Modifier.fillMaxSize()
@@ -69,7 +68,7 @@ fun ProjectImage(
 private fun ProjectImagePreview() {
     NawaTheme {
         ProjectImage(
-            painterResource(R.drawable.kafala),
+            imageKey = null,
             description = "Kafala Project",
             onBackClick = {},
             onShareClick = {},

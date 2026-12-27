@@ -82,7 +82,7 @@ private fun TransferNumberCardPreview() {
     NawaTheme {
         TransferNumberCard(
             summary = "حوّل 100 ج.م عبر فودافون كاش",
-            number = "01011121221",
+            number = "0100000000",
             onCopyClick = {}
         )
 

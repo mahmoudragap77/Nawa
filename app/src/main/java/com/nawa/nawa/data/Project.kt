@@ -12,4 +12,5 @@ data class Project(
     val endDate: String? = null,
     val beneficiariesPercent: Float = 0.9f,
     val tagline: String? = null,
+    val imageUrl: String? = null
 )
